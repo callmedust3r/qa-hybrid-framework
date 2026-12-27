@@ -1,4 +1,6 @@
-﻿# QA Hybrid Automation Framework (Python + Pytest + Playwright)
+# QA Hybrid Automation Framework (Python + Pytest + Playwright)
+
+![QA Automated Tests](https://github.com)
 
 Pet-проект по автоматизации тестирования веб-приложений, объединяющий проверку REST API и пользовательского интерфейса (UI) в одном фреймворке.
 

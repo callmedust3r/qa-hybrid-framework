@@ -3,7 +3,7 @@ import pytest
 
 @pytest.fixture(scope="session")
 def base_api_url():
-    return "https://fakestoreapi.com"
+    return "https://dummyjson.com"
 
 @pytest.fixture(scope="session")
 def base_ui_url():

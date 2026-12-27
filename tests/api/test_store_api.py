@@ -1,4 +1,4 @@
-﻿import requests
+import requests
 from pydantic import BaseModel
 
 class ProductSchema(BaseModel):
@@ -19,5 +19,4 @@ def test_get_single_product(base_api_url):
 
 def test_get_non_existent_product(base_api_url):
     response = requests.get(f"{base_api_url}/products/999999")
-    assert response.status_code == 200
-    assert response.text == ""
+    assert response.status_code == 404
